@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Placeholder pixel tower: 3 floors + basement, drawn on a 108dp adaptive canvas. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:fillColor="#3C4A6E" android:pathData="M36,30h36v54h-36z" />
+    <path android:fillColor="#E9A94B" android:pathData="M40,34h12v10h-12z" />
+    <path android:fillColor="#5B8FD9" android:pathData="M56,34h12v10h-12z" />
+    <path android:fillColor="#7A62D6" android:pathData="M40,48h12v10h-12z" />
+    <path android:fillColor="#E9A94B" android:pathData="M56,48h12v10h-12z" />
+    <path android:fillColor="#5B8FD9" android:pathData="M40,62h12v10h-12z" />
+    <path android:fillColor="#7A62D6" android:pathData="M56,62h12v10h-12z" />
+    <path android:fillColor="#4B3B63" android:pathData="M36,76h36v8h-36z" />
+    <path android:fillColor="#FFD54A" android:pathData="M50,20h8v10h-8z" />
+</vector>
